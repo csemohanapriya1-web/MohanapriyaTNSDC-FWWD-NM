@@ -1,0 +1,92 @@
+/*General Styles */
+
+body{
+
+  background-color:pink;
+
+}
+
+body 
+
+{
+
+ margin:0 ; font-family: Arial, sans-serif; scroll-behavior: smooth;
+
+}
+
+header {
+
+background-color: purple;padding:10px 20px;
+
+}
+
+.navbar 
+
+{max-width:3000px;
+
+  color:white;
+
+  margin:auto;
+
+  background-color:purple;
+
+ display: flex; align-items: center;
+
+justify-content: space-between; 
+
+ padding:10px 20px;
+
+  
+
+}
+
+.nav-Links  {
+
+List-style:none;
+
+  margin:0px;
+
+padding :10px 0px;
+
+display: flex;
+
+  }
+.nav-Links  { 
+
+color:black;
+
+text-decoration:none;
+
+  background-color:purple;
+
+  padding:10px 0px;
+
+}
+
+.menu-toggle { } display: flex; font-size: 26px; cursor: pointer;
+
+/* Hero Section */.hero { background: Linear-gradient(to right, #4facfe, #00f2fe);
+
+  color:black;
+
+  text-align:center;
+
+  padding:80px 112px;
+
+}
+
+.hero h1 span {
+
+color:purple;
+
+}
+
+.btn {
+
+background: white;
+
+ color: #333; padding: 20px 20px; text-decoration: bold; margin-top: 10px; display: inline-block; border-radius:3px;
+
+/* About Section */.about { } padding: 50px 30px; text-align: center;
+
+.about-content { } display: flex; flex-wrap: wrap; justify-content: center; align-
